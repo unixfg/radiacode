@@ -27,7 +27,7 @@ dependencies = [
 [project.optional-dependencies]
 test = [
   "httpx==0.29.0",
-  "hypothesis==6.170.24",
+  "hypothesis==6.170.26",
   "jsonschema==4.26.0",
   "lxml==6.2.1",
   "mypy==2.4.1",
